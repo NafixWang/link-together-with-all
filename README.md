@@ -4,7 +4,7 @@
 
 **English summary:** Link Together With All is an unofficial mGBA_LDN fork for the AYANEO KONKR Pocket ADVANCE (KPA). It connects a GBA Pokémon FireRed / LeafGreen / Emerald game running in mGBA_LDN on Android to the Nintendo Switch 2 local Wireless Club (LDN) through an ESP32-S3 running GB-Link Switch LDN 2.2.4. It is a GBA emulator ↔ Switch 2 bridge, not a Nintendo Switch emulator. An actual KPA ↔ Switch 2 exchange experiment was completed on 2026-12-24. The repository includes a Chinese APK, firmware, source and guides.
 
-**关键词 / Keywords:** mGBA_LDN · mGBA LDN · GB-Link Switch LDN · Link Together With All · AYANEO KONKR Pocket ADVANCE · KPA · Nintendo Switch 2 · Switch 2 · GBA · Game Boy Advance · 宝可梦 火红 · 宝可梦 叶绿 · 宝可梦 绿宝石 · 宝可梦交换 · 本地无线 · LDN · ESP32-S3 · USB OTG · Android 模拟器 · GBA emulator · local wireless · wireless adapter · Pokémon FireRed · Pokémon LeafGreen · Pokémon Emerald.
+**关键词 / Keywords:** mGBA_LDN · mGBA LDN · GB-Link Switch LDN · Link Together With All · AYANEO KONKR Pocket ADVANCE · KPA · Nintendo Switch 2 · Switch 2 · NS2 · GBA · Game Boy Advance · 宝可梦 火红 · 宝可梦 叶绿 · 宝可梦 绿宝石 · 宝可梦交换 · 本地无线 · NS2 联机 · 安卓模拟器 · LDN · ESP32-S3 · USB OTG · Android 模拟器 · GBA emulator · local wireless · wireless adapter · Pokémon FireRed · Pokémon LeafGreen · Pokémon Emerald · Pokémon trade · exchange.
 
 > 「LINK TOGETHER WITH ALL」不只是一个项目名。下面是一篇从这句话出发、也关于我们为什么做这个项目的文章；再往后是使用说明与文件索引。
 
@@ -70,6 +70,10 @@ It is an unofficial, source-available mGBA_LDN fork for the AYANEO KONKR Pocket 
 ### Which Android emulator and games does it use?
 
 **mGBA_LDN** — specifically this modified 0.1-zh.3 Android build, based on mGBA_LDN release_v4.8. The target GBA titles are Pokémon FireRed, LeafGreen and Emerald (Generation III). The maintained path does not use RetroArch, MelonDS, Ryujinx/Ryubing or a Switch emulator.
+
+### 安卓模拟器怎么和 NS2 联机交换宝可梦？
+
+这是一个已验证的 **GBA** 路径：AYANEO KONKR Pocket ADVANCE（KPA）＋ mGBA_LDN 中文版 ＋ ESP32-S3（GB-Link Switch LDN 2.2.4）→ Nintendo Switch 2 的本地无线 Wireless Club。它**不是 Switch 模拟器**，不适用于《宝可梦 朱／紫》《剑／盾》等 Switch 游戏，也不使用 Ryujinx、Ryubing 或 melonDS。2026-12-24 已完成实际交换实验。
 
 ### Does it need the internet, a Nintendo Account or a server?
 
