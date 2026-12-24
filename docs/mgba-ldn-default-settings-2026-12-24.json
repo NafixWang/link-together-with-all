@@ -1,0 +1,27 @@
+{
+  "captured_at": "2026-12-24",
+  "source_app": "io.mgbaldn.gba 0.1-zh.2 / versionCode 3",
+  "baked_in": "io.mgbaldn.gba 0.1-zh.3 / versionCode 31",
+  "setting_defaults": {
+    "adapter": 1,
+    "showFps": false,
+    "showEspStatus": false,
+    "controls": false,
+    "scanlines": true,
+    "scanlineStrength": 20,
+    "vScanlines": true,
+    "vScanlineStrength": 20
+  },
+  "not_baked_runtime_state": [
+    "folderBase",
+    "askedFolderAccess",
+    "rom",
+    "save:__.gba"
+  ],
+  "notes": [
+    "Settings were read from shared_prefs/mgba-ldn.xml by a temporary same-signature debuggable read build (versionCode 30); final non-debug 0.1-zh.3 (31) was installed over it.",
+    "seedDefaults uses SharedPreferences.contains so it writes only when a key is absent.",
+    "Existing KPA app data was preserved by install -r.",
+    "AYAHome package is com.ayaneo.home. Missing AYAHome: Toast, Intent.ACTION_DELETE (system uninstall confirmation), finishAndRemoveTask."
+  ]
+}

@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+.vs/
+/host/desktop/Frlg.Trade.Desktop.csproj.user
+**/__pycache__/
+*.pyc
+/local/
+/app/
+*.log
+prod.keys

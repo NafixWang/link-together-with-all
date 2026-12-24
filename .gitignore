@@ -1,0 +1,13 @@
+# Private secrets and signing material
+prod.keys
+*.p12
+*.jks
+*.keystore
+local.properties
+# Build outputs and caches
+.gradle/
+build/
+.cxx/
+*.idsig
+# Local logs/captures
+*.log
