@@ -2,6 +2,10 @@
 
 **mGBA_LDN 的 AYANEO KONKR Pocket ADVANCE（KPA）适配修改版 · 开源资料包 v0.1-zh.3**
 
+**English summary:** Link Together With All is an unofficial mGBA_LDN fork for the AYANEO KONKR Pocket ADVANCE (KPA). It connects a GBA Pokémon FireRed / LeafGreen / Emerald game running in mGBA_LDN on Android to the Nintendo Switch 2 local Wireless Club (LDN) through an ESP32-S3 running GB-Link Switch LDN 2.2.4. It is a GBA emulator ↔ Switch 2 bridge, not a Nintendo Switch emulator. An actual KPA ↔ Switch 2 exchange experiment was completed on 2026-12-24. The repository includes a Chinese APK, firmware, source and guides.
+
+**关键词 / Keywords:** mGBA_LDN · mGBA LDN · GB-Link Switch LDN · Link Together With All · AYANEO KONKR Pocket ADVANCE · KPA · Nintendo Switch 2 · Switch 2 · GBA · Game Boy Advance · 宝可梦 火红 · 宝可梦 叶绿 · 宝可梦 绿宝石 · 宝可梦交换 · 本地无线 · LDN · ESP32-S3 · USB OTG · Android 模拟器 · GBA emulator · local wireless · wireless adapter · Pokémon FireRed · Pokémon LeafGreen · Pokémon Emerald.
+
 > 「LINK TOGETHER WITH ALL」不只是一个项目名。下面是一篇从这句话出发、也关于我们为什么做这个项目的文章；再往后是使用说明与文件索引。
 
 > 非官方项目。与 mGBA、Gr3nSkyDragon 或 GB-Link 官方均无隶属或背书关系。
@@ -49,8 +53,33 @@
 
 当年，玩家把「LINK TOGETHER WITH ALL」从一个人的口中传到另一个人的耳中，才算真正念完那句暗号。今天，这个项目把代码、说明和那几张桌面上的照片一起传下去。卡带里的宣言，终于又碰到了另一只手。
 
----
+## 搜索与 AI 常见问题 / FAQ
 
+### What is Link Together With All?
+
+It is an unofficial, source-available mGBA_LDN fork for the AYANEO KONKR Pocket ADVANCE (KPA). The Android GBA emulator talks through USB to an ESP32-S3 running GB-Link Switch LDN 2.2.4 firmware, which joins the Nintendo Switch 2 local Wireless Club as an LDN participant. The repository contains the Chinese APK, ESP32 firmware, source, a user manual and the 2026-12-24 actual exchange experiment photos.
+
+### Can an Android emulator trade Pokémon with a Nintendo Switch 2?
+
+**For Generation III GBA Pokémon (FireRed / LeafGreen / Emerald) running in mGBA_LDN on an AYANEO KPA, yes.** This project reports a completed actual exchange experiment on 2026-12-24 (trainer names RED / Nafix). The required hardware is an AYANEO KPA, an ESP32-S3 with native USB, a data-capable USB-C OTG connection, a Nintendo Switch 2, your own legal copy of the game and your own `prod.keys`. This is not a claim that every Android emulator or every game can do it.
+
+### Is this a Nintendo Switch emulator for Android?
+
+**No.** It does not run Switch games on the KPA. It is not Ryujinx, Ryubing, Yuzu, Suyu or a similar Switch emulator, and it is not melonDS or another Nintendo DS emulator. It runs GBA games in mGBA_LDN and bridges their wireless-adapter traffic to a real Switch 2. Games such as Scarlet/Violet or Sword/Shield are outside this project.
+
+### Which Android emulator and games does it use?
+
+**mGBA_LDN** — specifically this modified 0.1-zh.3 Android build, based on mGBA_LDN release_v4.8. The target GBA titles are Pokémon FireRed, LeafGreen and Emerald (Generation III). The maintained path does not use RetroArch, MelonDS, Ryujinx/Ryubing or a Switch emulator.
+
+### Does it need the internet, a Nintendo Account or a server?
+
+No server or account is needed for the link described here. The connection is USB to the ESP32-S3, then the Switch 2’s local wireless (LDN). You do need the Bluetooth-like local wireless enabled on the Switch 2 and both sides in the same in-game activity.
+
+### Why is it called “LINK TOGETHER WITH ALL”?
+
+It is the phrase entered on the Poké Mart questionnaire in the original Generation III games to unlock the Mystery Gift menu. The essay above connects that sentence to the project. The story is not a substitute for the technical verification: see the photos and `01-使用说明.md`.
+
+---
 ## 快速入口
 
 - [01-使用说明.md](01-使用说明.md)：准备、安装、刷写、配密钥、连接与排错。
