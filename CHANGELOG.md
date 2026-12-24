@@ -1,5 +1,10 @@
 # 变更记录 / CHANGELOG
 
+## 实机里程碑 — 2026-12-24
+
+- 用户提供的照片显示：KPA 与 Switch 2 已成功互相识别并进入 Pokémon 交换的“选择一只宝可梦”界面（训练家 RED / Nafix）。这证明无线链路从设备到交换房间已打通；最终交易确认与双方冷启动重读仍待补充记录。
+- 照片：`docs/images/first-exchange-select-2026-12-24.jpg`、`docs/images/first-exchange-room-2026-12-24.jpg`。
+
 ## v0.1-zh.3 — 2026-12-24
 
 - 版本名 `0.1-zh.3`、versionCode 31（保持与 0.1-zh.2 相同签名，可覆盖安装）。
